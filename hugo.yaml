@@ -28,6 +28,11 @@ params:
     showRecentItems: 12
     cardView: false
   article:
+    showHero: true
+    heroStyle: "background"
+    layoutBackgroundBlur: true
+    showRelatedContent: true
+    relatedContentLimit: 6
     showWordCount: false
     showReadingTime: false
     showDate: true
@@ -45,3 +50,23 @@ menus:
     - name: 검색
       pageRef: search
       weight: 20
+
+related:
+  threshold: 0
+  toLower: false
+  indices:
+    - name: tags
+      weight: 100
+    - name: categories
+      weight: 100
+    - name: series
+      weight: 50
+    - name: authors
+      weight: 20
+    - name: date
+      weight: 10
+    - name: fragmentrefs
+      type: fragments
+      applyFilter: false
+      weight: 10
+themesDir: "/Users/twinssn/Projects/shared-themes"

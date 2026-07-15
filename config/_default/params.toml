@@ -1,0 +1,6 @@
+defaultBackgroundImage = "/img/background.svg"
+defaultAppearance = "light"
+autoSwitchAppearance = false
+
+[params]
+  googleAnalytics = "G-6GTJJ8FMD1"

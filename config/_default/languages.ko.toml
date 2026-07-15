@@ -1,0 +1,10 @@
+languageCode = "ko"
+languageName = "한국어"
+weight = 1
+title = "내 차 찾기"
+
+[params]
+  displayName = "KO"
+  isoCode = "ko"
+  dateFormat = "2006년 1월 2일"
+  copyright = "© {year} 내 차 찾기"
