@@ -29,6 +29,9 @@
       {{ end }}
     </header>
 
+    {{/* Top leaderboard ad */}}
+    {{ partial "adsense/top.html" . }}
+
     {{/* Body */}}
     <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
       {{ $enableToc := site.Params.article.showTableOfContents | default false }}
@@ -83,7 +86,7 @@
             {{ end }}
           {{ end }}
 
-          {{ partial "adsense/leaderboard.html" . }}
+          {{ partial "adsense/top.html" . }}
 
           {{ $defaultReplyByEmail := site.Params.replyByEmail }}
           {{ $replyByEmail := default $defaultReplyByEmail .Params.replyByEmail }}
