@@ -11,6 +11,10 @@ taxonomies:
   tag: "tags"
   category: "categories"
 params:
+  advertisement:
+    adsense: "ca-pub-6677996696534146"
+    inArticleSlot: "5717211164"
+    leaderboardSlot: "5717211164"
   colorScheme: "slate"
   defaultAppearance: "dark"
   autoSwitchAppearance: false
