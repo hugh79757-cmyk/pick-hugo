@@ -5,6 +5,9 @@
 {{- /* Title */ -}}
 <title>{{ if eq .IsHome true }}{{ site.Title }}{{ else }}{{ .Title | plainify }} | {{ site.Title }}{{ end }}</title>
 
+{{- /* Canonical */ -}}
+<link rel="canonical" href="{{ if .Params.canonicalURL }}{{ .Params.canonicalURL }}{{ else }}{{ .Permalink }}{{ end }}">
+
 {{- /* JSON-LD for Home Page */ -}}
 {{- if eq .IsHome true }}
 <script type="application/ld+json">
