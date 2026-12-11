@@ -1,0 +1,20 @@
+# 내 차 찾기 SEO/GEO 정보
+# 사이트: https://pick.informationhot.kr/
+
+## 사이트 주제
+예산과 용도에 맞는 차량을 비교 검토하는 가이드입니다. 3년 총비용, 유지비, 잔존가치를 기준으로 모델을 비교합니다.
+
+## 주요 경로
+- / : 홈 (사이트 소개 및 최신 글)
+- /posts/ : 전체 글 목록
+- /categories/ : 카테고리별 글
+- /tags/ : 태그별 글
+
+## sitemap
+- /sitemap.xml : 전체 글 URL 및 수정일
+- /index.xml : RSS 피드
+
+## SEO/GEO 메타
+- 홈: WebSite + Organization JSON-LD, meta description, og:image 폴백
+- 개별 글: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink/image)
+- 기본 대표 이미지: /og-default.jpg
